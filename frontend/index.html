@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kurale&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kurale&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Julius+Sans+One&family=Kurale&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rokkitt:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <title>Vexa</title>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Vexa</div>
+  
+    <ul class="nav-right">
+      <li><a href="#challenge">Challenge</a></li>
+      <li><a href="#solution">Solution</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#vision">Vision</a></li>
+    </ul>
+
+    <a href="#cta" class="cta-btn">Join Us</a>
+  </nav>
+  <div class="hero-section">
+    <div class="cartes">
+      <img src="./pictures/carte.png" alt="carte">
+    </div>
+    <div class="slogan">
+      <p class="slogan-tx1">Smarter Security</p>
+      <p class="slogan-tx2">Safer Transactions</p>
+    </div>
+  </div>
+  <div class="Challenge-section">
+  <div class="Challenge-pic">
+    <img src="./pictures/femme.png" alt="Challenge-pic">
+    
+    <!-- Conteneur qui regroupe les deux slogans -->
+    <div class="challenge-text">
+      <div class="seconde-slogan">
+        The Challenge of <br>
+        Modern Transactions
+      </div>
+      <div class="under-slogan">
+        Traditional banks struggle to provide <br>
+        real-time detection
+      </div>
+    </div>
+  </div>
+</div>
+  <div class="Solution-section">
+    <div class="solution-pic">
+      <img src="./pictures/homme.png" alt="solution">
+      <div class="third-slogan">
+        <p class="slogan3">The</p>
+        <p class="slogan4">Vexa Solution</p>
+      </div>
+      <div class="under-sloganII">
+        <p class="under-slogan3">AI-powered protection</p>
+        <p class="under-slogan4">that stops fraud before it happens</p>
+      </div>
+    </div>
+  </div>
+  <script src="./script.js"></script>
+  <div class="unique-vexa-section">
+    <div class="logo-1">
+      <img src="./pictures/Group 16.png" alt="logo-1">
+        <div class="sloganIII">
+          <p class="slogan5">What</p>
+          <p class="slogan6">Makes Vexa Unique</p>
+      </div>
+    </div>
+  </div>
+  <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+        }
+      });
+    }, { threshold: 0.2 }); // déclenche quand 20% de la section est visible
+
+    const target = document.querySelector(".sloganIII");
+    observer.observe(target);
+  });
+</script>
+  <div class="features-box">
+    <div class="feature">
+      <h2>Real-Time Fraud Shield</h2>
+      <p>Transactions are monitored live with AI models that adapt instantly to new threats</p>
+    </div>
+    <div class="feature">
+      <h2>Adaptive Intelligence</h2>
+      <p>Vexa learns user behavior patterns to distinguish between normal and suspicious activity with unmatched precision</p>
+    </div>
+  </div>
+  <div class="features-box">
+  <div class="feature">
+    <h2>Seamless Integration</h2>
+    <p>
+      Plug-and-play API that connects effortlessly with banks, fintechs, 
+      and merchants — without disrupting their ecosystem
+    </p>
+  </div>
+  <div class="feature">
+    <h2>Beyond Transactions</h2>
+    <p>
+      Not just payments — Vexa protects sensitive data, user identity, 
+      and device access with the same intelligence
+    </p>
+  </div>
+</div>
+
+<div class="features-box">
+  <div class="feature">
+    <h2>User-Centric Experience</h2>
+    <p>
+      Designed to be invisible when everything is safe, 
+      and instantly responsive when action is needed
+    </p>
+  </div>
+</div>
+<div class="works-in-action-section">
+    <div class="logo-2">
+      <img src="./pictures/Group 19.png" alt="logo-2">
+        <div class="sloganIV">
+          <p class="slogan7">How</p>
+          <p class="slogan8">Vexa Works in Action</p>
+      </div>
+    </div>
+  </div>
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+          }
+        });
+      }, { threshold: 0.2 }); // déclenche quand 20% de la section est visible
+
+      const target = document.querySelector(".sloganIV");
+      observer.observe(target);
+    });
+  </script>
+  <div class="works-in-action-section2">
+  <div class="ligne">
+    <img src="./pictures/Group 22.png" alt="timeline line">
+
+    <div class="text">
+      <div class="step">
+        <p class="titre">Transaction Initiated</p>
+        <p class="desc">A payment is made — online, in-store</p>
+      </div>
+
+      <div class="step">
+        <p class="titre">Instant AI Analysis</p>
+        <p class="desc">Vexa’s engine evaluates the amount, location, device, and user behavior in milliseconds</p>
+      </div>
+
+      <div class="step">
+        <p class="titre">Risk Decision</p>
+        <p class="desc">The system instantly classifies the transaction as Safe, Suspicious, or Blocked</p>
+      </div>
+
+      <div class="step">
+        <p class="titre">Seamless User Experience</p>
+        <p class="desc">Legit payments go through with zero friction, while suspicious ones trigger smart alerts or extra verification</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,383 @@
+body {
+  margin: 0;
+  background-color: #060E1C;
+  color: white;
+  overflow-x: hidden;
+}
+
+.navbar {
+  font-family: "Roboto", sans-serif;
+  font-style: normal;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+
+.logo {
+  font-family: "Kurale", serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 24px;
+  color: white;
+}
+
+.nav-right {
+  display: flex;
+  gap: 30px;
+  flex: 1;
+  justify-content: center; /* centre les liens au milieu */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-right a {
+  text-decoration: none;
+  color: white;
+  font-weight: 350;
+  transition: color 0.3s ease;
+}
+
+.nav-right a:hover {
+  color: #c0bfbf;
+}
+
+.cta-btn {
+  text-decoration: none;
+  background: #ffffff;
+  color: #060E1C;
+  padding: 10px 18px;
+  border-radius: 2rem;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.cta-btn:hover {
+  background: #c0bfbf;
+}
+.cartes img{
+  width: 32rem;   /* largeur */
+  height: auto;
+  margin-left: 1%;
+}
+.hero-section{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap:20%;
+}
+.slogan{
+  font-family: "Roboto", sans-serif;
+  font-style: normal;
+  font-weight: 250;
+  font-size: 2.4rem;
+  margin-right: 10%;
+  margin: 0;
+  line-height: 0.5;
+}
+
+.slogan p {
+  opacity: 0;                 /* texte invisible au départ */
+  transform: translateY(20px); /* décale vers le bas */
+  animation: fadeInUp 1s forwards; /* animation appliquée */
+}
+
+/* animation pour la première ligne */
+.slogan-tx1 {
+  animation-delay: 0s; /* commence immédiatement */
+}
+
+/* animation pour la deuxième ligne */
+.slogan-tx2 {
+  animation-delay: 0.5s; /* commence un peu plus tard */
+}
+
+/* Définition de l’animation */
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0); /* revient à la position normale */
+  }
+}
+.Challenge-section {
+  margin-top: 10%;
+}
+
+.Challenge-pic {
+  position: relative;
+}
+
+.Challenge-pic img {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow-x: hidden;
+}
+
+/* Conteneur qui gère la position des deux textes */
+.challenge-text {
+  position: absolute;
+  top: 30%;       
+  left: 28%;      
+  transform: translateX(-50%);
+  text-align: start;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.seconde-slogan {
+  font-family: "Roboto", sans-serif;
+  font-weight: 800;
+  font-size: 3.6rem;
+  line-height: 1.2;
+}
+
+.under-slogan {
+  font-family: "Rokkitt", serif;
+  font-weight: 700;
+  font-size: 1.7rem;
+  color: #4F4F4F;
+  line-height: 1.4;
+}
+
+.solution-pic {
+  position: relative;
+}
+
+.solution-pic img {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow-x: hidden;
+}
+
+/* Grand slogan */
+.third-slogan {
+  font-family: "Roboto", sans-serif;
+  font-style: normal;
+  position: absolute;
+  top: 22%;
+  left: 25%;
+  transform: translateX(-50%);
+  color: white;
+  text-align: start;
+  font-weight: 800;
+  font-size: 3.6rem;
+  line-height: 0.2;  /* remet un line-height normal */
+  margin: 0;
+}
+
+/* Texte en dessous du slogan */
+.under-sloganII {
+  position: absolute;
+  top: calc(35% + 80px);  /* se place sous le slogan (ajuste la valeur 80px si besoin) */
+  left: 25%;
+  transform: translateX(-50%);
+  font-family: "Rokkitt", serif;
+  font-weight: 300;
+  font-size: 1.7rem;
+  font-style: normal;
+  color: #707070;
+  line-height: 0;
+  margin: 0;
+}
+.logo-1{
+  position: relative;
+}
+.logo-1 img{
+  width: 20%;
+  height: auto;
+  margin-left: 15%;
+  margin-top: 10%;
+}
+.unique-vexa-section{
+  display: flex;
+}
+/* Container slogans */
+/* Container slogans */
+.sloganIII {
+  position: absolute;
+  font-family: "Roboto", sans-serif;
+  font-style: normal;
+  left: 55%;
+  top: 40%;
+  color: white;
+  text-align: start;
+  font-weight: 800;
+  font-size: 3.6rem;
+  line-height: 0.2;
+  margin: 0;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 3s ease-out;
+}
+
+.sloganIII.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.features-box {
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin: 100px 0;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.features-box.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.feature {
+  background-color: #0D0D0D;
+  color: #eee;
+  padding: 40px;
+  border-radius: 2rem;
+  border: 2px solid rgba(166,142,10,0.4);
+  width: 320px;
+}
+
+.feature h2 {
+  font-weight: 800;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #A68E0A;
+}
+
+.feature p {
+  font-weight: 300;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #7F7F7F;
+}
+
+.logo-2{
+  position: relative;
+}
+.logo-2 img{
+  width: 20%;
+  height: auto;
+  margin-left: 65%;
+  margin-top: 10%;
+}
+.works-in-action-section{
+  display: flex;
+}
+.sloganIV {
+  position: absolute;
+  font-family: "Roboto", sans-serif;
+  font-style: normal;
+  left: 10%;
+  top: 40%;
+  color: white;
+  text-align: start;
+  font-weight: 800;
+  font-size: 3.6rem;
+  line-height: 0.2;
+  margin: 0;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 3s ease-out;
+}
+
+.sloganIV.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.works-in-action-section2 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding-top: 5%;
+  margin-left: 8%;
+}
+
+/* Conteneur principal (image + texte) */
+.ligne {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 60px; /* espace entre l'image et les textes */
+}
+
+/* Image du trait vertical */
+.ligne img {
+  width: 4rem;
+  height: auto;
+  margin-top: 1%;
+}
+
+/* Zone texte à droite */
+.text {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20%; /* espace entre les étapes */
+  padding-top: 2%;
+}
+
+/* Chaque bloc texte */
+.step {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Titre */
+.titre {
+  font-family: "Julius Sans One", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  color: #4B4B4B;
+  font-size: 2.3rem;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+/* Description */
+.desc {
+  font-family: "Inter", sans-serif;
+  font-style: normal;
+  color: #A8A5A5;
+  font-weight: 300;
+  line-height: 1.5;
+  font-size: 1.1rem;
+  margin-top: 0.8rem;
+  max-width: 430px;
+}
+
+/* Animation d’apparition fluide */
+.step {
+  opacity: 0;
+  transform: translateX(-50px);
+  animation: slideIn 1s ease forwards;
+}
+
+.step:nth-child(1) { animation-delay: 0.2s; }
+.step:nth-child(2) { animation-delay: 0.6s; }
+.step:nth-child(3) { animation-delay: 1s; }
+.step:nth-child(4) { animation-delay: 1.4s; }
+
+@keyframes slideIn {
+  0% { opacity: 0; transform: translateX(-50px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+/* Hover effet chic */
+.step:hover .titre {
+  color: #A68E0A;
+  transform: translateX(8px);
+  text-shadow: 0 0 10px #A68E0A55;
+  transition: 0.5s;
+}
